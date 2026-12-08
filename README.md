@@ -2,8 +2,6 @@
 
 A 32-bit 5-stage pipelined MIPS processor featuring hardware **Hazard Detection** and **Data Forwarding** mechanisms, designed and verified in **Intel Quartus II** using Schematic Block Diagrams (`.bdf`) and Verilog HDL (`.v`).
 
-> **Course Project:** CE118 — Digital Logic Design / Computer Architecture (UIT - VNUHCM)
-
 ---
 
 ## 🏗️ Processor Architecture
