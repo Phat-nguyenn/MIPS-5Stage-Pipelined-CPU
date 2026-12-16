@@ -1,0 +1,85 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 64 64 296 720)
+	(text "IF_ID" (rect 5 0 40 16)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 141 31 156)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 20 16)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 27 41 43)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "reset" (rect 0 0 34 16)(font "Arial" (font_size 8)))
+		(text "reset" (rect 21 43 55 59)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "Flush" (rect 0 0 37 16)(font "Arial" (font_size 8)))
+		(text "Flush" (rect 21 155 58 171)(font "Arial" (font_size 8)))
+		(line (pt 0 160)(pt 16 160))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "Stall" (rect 0 0 30 16)(font "Arial" (font_size 8)))
+		(text "Stall" (rect 21 171 51 187)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 16 176))
+	)
+	(port
+		(pt 0 272)
+		(input)
+		(text "pc4_if[31..0]" (rect 0 0 83 16)(font "Arial" (font_size 8)))
+		(text "pc4_if[31..0]" (rect 21 267 104 283)(font "Arial" (font_size 8)))
+		(line (pt 0 272)(pt 16 272)(line_width 3))
+	)
+	(port
+		(pt 0 288)
+		(input)
+		(text "instr_if[31..0]" (rect 0 0 88 16)(font "Arial" (font_size 8)))
+		(text "instr_if[31..0]" (rect 21 283 109 299)(font "Arial" (font_size 8)))
+		(line (pt 0 288)(pt 16 288)(line_width 3))
+	)
+	(port
+		(pt 232 272)
+		(output)
+		(text "pc4_id[31..0]" (rect 0 0 88 16)(font "Arial" (font_size 8)))
+		(text "pc4_id[31..0]" (rect 123 267 211 283)(font "Arial" (font_size 8)))
+		(line (pt 232 272)(pt 216 272)(line_width 3))
+	)
+	(port
+		(pt 232 288)
+		(output)
+		(text "instr_id[31..0]" (rect 0 0 93 16)(font "Arial" (font_size 8)))
+		(text "instr_id[31..0]" (rect 118 283 211 299)(font "Arial" (font_size 8)))
+		(line (pt 232 288)(pt 216 288)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 216 640))
+	)
+)

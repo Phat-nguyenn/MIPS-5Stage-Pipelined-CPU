@@ -1,0 +1,113 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 64 64 384 800)
+	(text "MEM_WB" (rect 5 0 75 16)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 141 31 156)(font "Arial" ))
+	(port
+		(pt 0 64)
+		(input)
+		(text "clk" (rect 0 0 20 16)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 59 41 75)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 88)
+		(input)
+		(text "reset" (rect 0 0 34 16)(font "Arial" (font_size 8)))
+		(text "reset" (rect 21 83 55 99)(font "Arial" (font_size 8)))
+		(line (pt 0 88)(pt 16 88))
+	)
+	(port
+		(pt 0 312)
+		(input)
+		(text "mem_data[31..0]" (rect 0 0 115 16)(font "Arial" (font_size 8)))
+		(text "mem_data[31..0]" (rect 21 307 136 323)(font "Arial" (font_size 8)))
+		(line (pt 0 312)(pt 16 312)(line_width 3))
+	)
+	(port
+		(pt 0 336)
+		(input)
+		(text "alu_mem[31..0]" (rect 0 0 106 16)(font "Arial" (font_size 8)))
+		(text "alu_mem[31..0]" (rect 21 331 127 347)(font "Arial" (font_size 8)))
+		(line (pt 0 336)(pt 16 336)(line_width 3))
+	)
+	(port
+		(pt 0 552)
+		(input)
+		(text "WriteReg_mem[4..0]" (rect 0 0 141 16)(font "Arial" (font_size 8)))
+		(text "WriteReg_mem[4..0]" (rect 21 547 162 563)(font "Arial" (font_size 8)))
+		(line (pt 0 552)(pt 16 552)(line_width 3))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "MemtoReg_mem" (rect 0 0 116 16)(font "Arial" (font_size 8)))
+		(text "MemtoReg_mem" (rect 28 200 144 216)(font "Arial" (font_size 8)))
+		(line (pt 0 208)(pt 20 208))
+	)
+	(port
+		(pt 0 184)
+		(input)
+		(text "RegWrite_mem" (rect 0 0 106 16)(font "Arial" (font_size 8)))
+		(text "RegWrite_mem" (rect 26 176 132 192)(font "Arial" (font_size 8)))
+		(line (pt 0 184)(pt 18 184))
+	)
+	(port
+		(pt 320 312)
+		(output)
+		(text "mem_wb[31..0]" (rect 0 0 105 16)(font "Arial" (font_size 8)))
+		(text "mem_wb[31..0]" (rect 194 307 299 323)(font "Arial" (font_size 8)))
+		(line (pt 320 312)(pt 304 312)(line_width 3))
+	)
+	(port
+		(pt 320 296)
+		(output)
+		(text "alu_wb[31..0]" (rect 0 0 90 16)(font "Arial" (font_size 8)))
+		(text "alu_wb[31..0]" (rect 209 291 299 307)(font "Arial" (font_size 8)))
+		(line (pt 320 296)(pt 304 296)(line_width 3))
+	)
+	(port
+		(pt 320 552)
+		(output)
+		(text "WriteReg_wb[4..0]" (rect 0 0 126 16)(font "Arial" (font_size 8)))
+		(text "WriteReg_wb[4..0]" (rect 173 547 299 563)(font "Arial" (font_size 8)))
+		(line (pt 320 552)(pt 304 552)(line_width 3))
+	)
+	(port
+		(pt 320 280)
+		(output)
+		(text "MemtoReg_wb" (rect 0 0 101 16)(font "Arial" (font_size 8)))
+		(text "MemtoReg_wb" (rect 198 275 299 291)(font "Arial" (font_size 8)))
+		(line (pt 320 280)(pt 304 280))
+	)
+	(port
+		(pt 320 568)
+		(output)
+		(text "RegWrite_wb" (rect 0 0 90 16)(font "Arial" (font_size 8)))
+		(text "RegWrite_wb" (rect 209 563 299 579)(font "Arial" (font_size 8)))
+		(line (pt 320 568)(pt 304 568))
+	)
+	(drawing
+		(rectangle (rect 16 16 304 712))
+	)
+)

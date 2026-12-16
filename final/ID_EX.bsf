@@ -1,0 +1,274 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 64 64 408 976)
+	(text "ID_EX" (rect 5 0 46 16)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 333 31 348)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "CLK" (rect 0 0 29 16)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 27 50 43)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "reset" (rect 0 0 34 16)(font "Arial" (font_size 8)))
+		(text "reset" (rect 21 43 55 59)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "Flush" (rect 0 0 37 16)(font "Arial" (font_size 8)))
+		(text "Flush" (rect 21 59 58 75)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "ID_PC4[31..0]" (rect 0 0 95 16)(font "Arial" (font_size 8)))
+		(text "ID_PC4[31..0]" (rect 21 75 116 91)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
+	)
+	(port
+		(pt 0 536)
+		(input)
+		(text "ID_ReadData1[31..0]" (rect 0 0 141 16)(font "Arial" (font_size 8)))
+		(text "ID_ReadData1[31..0]" (rect 21 531 162 547)(font "Arial" (font_size 8)))
+		(line (pt 0 536)(pt 16 536)(line_width 3))
+	)
+	(port
+		(pt 0 552)
+		(input)
+		(text "ID_ReadData2[31..0]" (rect 0 0 141 16)(font "Arial" (font_size 8)))
+		(text "ID_ReadData2[31..0]" (rect 21 547 162 563)(font "Arial" (font_size 8)))
+		(line (pt 0 552)(pt 16 552)(line_width 3))
+	)
+	(port
+		(pt 0 568)
+		(input)
+		(text "ID_SignExt[31..0]" (rect 0 0 120 16)(font "Arial" (font_size 8)))
+		(text "ID_SignExt[31..0]" (rect 21 563 141 579)(font "Arial" (font_size 8)))
+		(line (pt 0 568)(pt 16 568)(line_width 3))
+	)
+	(port
+		(pt 0 784)
+		(input)
+		(text "ID_Rs[4..0]" (rect 0 0 76 16)(font "Arial" (font_size 8)))
+		(text "ID_Rs[4..0]" (rect 21 779 97 795)(font "Arial" (font_size 8)))
+		(line (pt 0 784)(pt 16 784)(line_width 3))
+	)
+	(port
+		(pt 0 800)
+		(input)
+		(text "ID_Rt[4..0]" (rect 0 0 73 16)(font "Arial" (font_size 8)))
+		(text "ID_Rt[4..0]" (rect 21 795 94 811)(font "Arial" (font_size 8)))
+		(line (pt 0 800)(pt 16 800)(line_width 3))
+	)
+	(port
+		(pt 0 816)
+		(input)
+		(text "ID_Rd[4..0]" (rect 0 0 76 16)(font "Arial" (font_size 8)))
+		(text "ID_Rd[4..0]" (rect 21 811 97 827)(font "Arial" (font_size 8)))
+		(line (pt 0 816)(pt 16 816)(line_width 3))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "ID_RegWrite" (rect 0 0 86 16)(font "Arial" (font_size 8)))
+		(text "ID_RegWrite" (rect 21 107 107 123)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 16 112))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "ID_MemToReg" (rect 0 0 100 16)(font "Arial" (font_size 8)))
+		(text "ID_MemToReg" (rect 21 123 121 139)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 16 128))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "ID_MemRead" (rect 0 0 92 16)(font "Arial" (font_size 8)))
+		(text "ID_MemRead" (rect 21 139 113 155)(font "Arial" (font_size 8)))
+		(line (pt 0 144)(pt 16 144))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "ID_MemWrite" (rect 0 0 93 16)(font "Arial" (font_size 8)))
+		(text "ID_MemWrite" (rect 21 155 114 171)(font "Arial" (font_size 8)))
+		(line (pt 0 160)(pt 16 160))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "ID_Branch" (rect 0 0 70 16)(font "Arial" (font_size 8)))
+		(text "ID_Branch" (rect 21 171 91 187)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 16 176))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "ID_BranchNE" (rect 0 0 92 16)(font "Arial" (font_size 8)))
+		(text "ID_BranchNE" (rect 21 187 113 203)(font "Arial" (font_size 8)))
+		(line (pt 0 192)(pt 16 192))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "ID_RegDst" (rect 0 0 73 16)(font "Arial" (font_size 8)))
+		(text "ID_RegDst" (rect 21 203 94 219)(font "Arial" (font_size 8)))
+		(line (pt 0 208)(pt 16 208))
+	)
+	(port
+		(pt 0 224)
+		(input)
+		(text "ID_ALUSrc" (rect 0 0 75 16)(font "Arial" (font_size 8)))
+		(text "ID_ALUSrc" (rect 21 219 96 235)(font "Arial" (font_size 8)))
+		(line (pt 0 224)(pt 16 224))
+	)
+	(port
+		(pt 0 240)
+		(input)
+		(text "ID_ALUop[2..0]" (rect 0 0 103 16)(font "Arial" (font_size 8)))
+		(text "ID_ALUop[2..0]" (rect 21 235 124 251)(font "Arial" (font_size 8)))
+		(line (pt 0 240)(pt 16 240)(line_width 3))
+	)
+	(port
+		(pt 344 224)
+		(output)
+		(text "EX_PC4[31..0]" (rect 0 0 100 16)(font "Arial" (font_size 8)))
+		(text "EX_PC4[31..0]" (rect 223 219 323 235)(font "Arial" (font_size 8)))
+		(line (pt 344 224)(pt 328 224)(line_width 3))
+	)
+	(port
+		(pt 344 536)
+		(output)
+		(text "EX_ReadData1[31..0]" (rect 0 0 146 16)(font "Arial" (font_size 8)))
+		(text "EX_ReadData1[31..0]" (rect 177 531 323 547)(font "Arial" (font_size 8)))
+		(line (pt 344 536)(pt 328 536)(line_width 3))
+	)
+	(port
+		(pt 344 552)
+		(output)
+		(text "EX_ReadData2[31..0]" (rect 0 0 146 16)(font "Arial" (font_size 8)))
+		(text "EX_ReadData2[31..0]" (rect 177 547 323 563)(font "Arial" (font_size 8)))
+		(line (pt 344 552)(pt 328 552)(line_width 3))
+	)
+	(port
+		(pt 344 568)
+		(output)
+		(text "EX_SignExt[31..0]" (rect 0 0 125 16)(font "Arial" (font_size 8)))
+		(text "EX_SignExt[31..0]" (rect 198 563 323 579)(font "Arial" (font_size 8)))
+		(line (pt 344 568)(pt 328 568)(line_width 3))
+	)
+	(port
+		(pt 344 784)
+		(output)
+		(text "EX_Rs[4..0]" (rect 0 0 81 16)(font "Arial" (font_size 8)))
+		(text "EX_Rs[4..0]" (rect 242 779 323 795)(font "Arial" (font_size 8)))
+		(line (pt 344 784)(pt 328 784)(line_width 3))
+	)
+	(port
+		(pt 344 800)
+		(output)
+		(text "EX_Rt[4..0]" (rect 0 0 77 16)(font "Arial" (font_size 8)))
+		(text "EX_Rt[4..0]" (rect 246 795 323 811)(font "Arial" (font_size 8)))
+		(line (pt 344 800)(pt 328 800)(line_width 3))
+	)
+	(port
+		(pt 344 816)
+		(output)
+		(text "EX_Rd[4..0]" (rect 0 0 81 16)(font "Arial" (font_size 8)))
+		(text "EX_Rd[4..0]" (rect 242 811 323 827)(font "Arial" (font_size 8)))
+		(line (pt 344 816)(pt 328 816)(line_width 3))
+	)
+	(port
+		(pt 344 24)
+		(output)
+		(text "EX_RegWrite" (rect 0 0 90 16)(font "Arial" (font_size 8)))
+		(text "EX_RegWrite" (rect 233 19 323 35)(font "Arial" (font_size 8)))
+		(line (pt 344 24)(pt 328 24))
+	)
+	(port
+		(pt 344 40)
+		(output)
+		(text "EX_MemToReg" (rect 0 0 105 16)(font "Arial" (font_size 8)))
+		(text "EX_MemToReg" (rect 218 35 323 51)(font "Arial" (font_size 8)))
+		(line (pt 344 40)(pt 328 40))
+	)
+	(port
+		(pt 344 56)
+		(output)
+		(text "EX_MemRead" (rect 0 0 96 16)(font "Arial" (font_size 8)))
+		(text "EX_MemRead" (rect 227 51 323 67)(font "Arial" (font_size 8)))
+		(line (pt 344 56)(pt 328 56))
+	)
+	(port
+		(pt 344 72)
+		(output)
+		(text "EX_MemWrite" (rect 0 0 97 16)(font "Arial" (font_size 8)))
+		(text "EX_MemWrite" (rect 226 67 323 83)(font "Arial" (font_size 8)))
+		(line (pt 344 72)(pt 328 72))
+	)
+	(port
+		(pt 344 88)
+		(output)
+		(text "EX_Branch" (rect 0 0 75 16)(font "Arial" (font_size 8)))
+		(text "EX_Branch" (rect 248 83 323 99)(font "Arial" (font_size 8)))
+		(line (pt 344 88)(pt 328 88))
+	)
+	(port
+		(pt 344 104)
+		(output)
+		(text "EX_BranchNE" (rect 0 0 96 16)(font "Arial" (font_size 8)))
+		(text "EX_BranchNE" (rect 227 99 323 115)(font "Arial" (font_size 8)))
+		(line (pt 344 104)(pt 328 104))
+	)
+	(port
+		(pt 344 120)
+		(output)
+		(text "EX_RegDst" (rect 0 0 77 16)(font "Arial" (font_size 8)))
+		(text "EX_RegDst" (rect 246 115 323 131)(font "Arial" (font_size 8)))
+		(line (pt 344 120)(pt 328 120))
+	)
+	(port
+		(pt 344 136)
+		(output)
+		(text "EX_ALUSrc" (rect 0 0 80 16)(font "Arial" (font_size 8)))
+		(text "EX_ALUSrc" (rect 243 131 323 147)(font "Arial" (font_size 8)))
+		(line (pt 344 136)(pt 328 136))
+	)
+	(port
+		(pt 344 240)
+		(output)
+		(text "EX_ALUop[2..0]" (rect 0 0 108 16)(font "Arial" (font_size 8)))
+		(text "EX_ALUop[2..0]" (rect 213 232 321 248)(font "Arial" (font_size 8)))
+		(line (pt 344 240)(pt 328 240)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 8 328 896))
+	)
+)

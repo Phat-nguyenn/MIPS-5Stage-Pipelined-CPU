@@ -1,0 +1,45 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 216 112)
+	(text "PCSrc_Logic" (rect 5 0 93 16)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 77 40 92)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Branch" (rect 0 0 48 16)(font "Arial" (font_size 8)))
+		(text "Branch" (rect 21 27 69 43)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "BranchNE" (rect 0 0 64 16)(font "Arial" (font_size 8)))
+		(text "BranchNE" (rect 21 43 85 59)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "Zero" (rect 0 0 32 16)(font "Arial" (font_size 8)))
+		(text "Zero" (rect 21 59 53 75)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 200 32)
+		(output)
+		(text "PCSrc" (rect 0 0 40 16)(font "Arial" (font_size 8)))
+		(text "PCSrc" (rect 139 27 179 43)(font "Arial" (font_size 8)))
+		(line (pt 200 32)(pt 184 32))
+	)
+	(drawing
+		(rectangle (rect 16 16 184 80))
+	)
+)

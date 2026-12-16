@@ -1,0 +1,71 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 64 64 376 288)
+	(text "DATA_MEMORY" (rect 5 0 123 16)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 109 31 124)(font "Arial" ))
+	(port
+		(pt 88 0)
+		(input)
+		(text "MEMREAD" (rect 0 0 79 16)(font "Arial" (font_size 8)))
+		(text "MEMREAD" (rect 80 25 96 104)(font "Arial" (font_size 8))(vertical))
+		(line (pt 88 0)(pt 88 17))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "ADDRESS[31..0]" (rect 0 0 118 16)(font "Arial" (font_size 8)))
+		(text "ADDRESS[31..0]" (rect 21 155 139 171)(font "Arial" (font_size 8)))
+		(line (pt 0 160)(pt 16 160)(line_width 3))
+	)
+	(port
+		(pt 184 0)
+		(input)
+		(text "MEMWRITE" (rect 0 0 84 16)(font "Arial" (font_size 8)))
+		(text "MEMWRITE" (rect 176 25 192 109)(font "Arial" (font_size 8))(vertical))
+		(line (pt 184 0)(pt 184 17))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "CLK" (rect 0 0 29 16)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 75 50 91)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "WRITEDATA[31..0]" (rect 0 0 132 16)(font "Arial" (font_size 8)))
+		(text "WRITEDATA[31..0]" (rect 21 171 153 187)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 16 176)(line_width 3))
+	)
+	(port
+		(pt 312 160)
+		(output)
+		(text "READDATA[31..0]" (rect 0 0 126 16)(font "Arial" (font_size 8)))
+		(text "READDATA[31..0]" (rect 165 155 291 171)(font "Arial" (font_size 8)))
+		(line (pt 312 160)(pt 296 160)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 296 216))
+	)
+)
